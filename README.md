@@ -53,15 +53,15 @@ Requires Python 3.9+. No external packages.
 ## Statement of Applicability (SoA)
 `data/soa.csv` lists all **93 ISO/IEC 27001:2022 Annex A controls**, each with an applicability decision,
 justification, linked risks, implementation status and target date. The readable version is
-`docs/statement_of_applicability.md` (draft v0.2, pending approval).
+`docs/statement_of_applicability.md` (draft v0.3, pending management approval).
 
 - **91 applicable, 2 not applicable** (7.12 and 8.30, both with written reasons marked as assumptions to validate)
 - Status counts: 6 Partial, 34 Planned, 51 Not assessed, 0 Implemented. Controls the scenario does not describe are
   marked *Not assessed* rather than guessed.
 - Every one of the 13 risks traces to at least one control.
-- **Provenance:** of 80 control-to-risk links, 25 come from the source compliance mapping (R-001 to R-007) and 55 are
-  analyst additions, marked with `*` in the report and listed in the `analyst_added_links` column for validation.
-  R-008 to R-013 have no source mapping, so all of their links are additions.
+- **Provenance:** of 69 control-to-risk links, 25 come from the source compliance mapping (R-001 to R-007) and 44 are
+  analyst additions that the author reviewed and validated (marked with `*` in the report). During review, 11 other
+  proposed links were removed. R-008 to R-013 have no source mapping, so all of their links are validated additions.
 
 ```bash
 python src/soa_check.py
@@ -75,29 +75,9 @@ inherent vs residual scoring | treatment options (mitigate, avoid, transfer, acc
 ISO 27001 Annex A and NIST CSF mapping | Statement of Applicability | vendor tiering | incident severity and notification |
 KRIs and board communication
 
-## Acknowledgements & Project Transparency
-Company and Scenario Development :
-PayLoop is a fictional fintech company created with AI assistance. Its organizational background, business operations, company setup, and initial risk scenarios were developed for educational and GRC portfolio demonstration purposes.
-
-GRC Assessment and Validation:
-The GRC assessment and validation were conducted by the author, drawing upon acquired knowledge, educational background, and completed professional certifications and diplomas.
-The author's responsibilities included:
--Risk identification and categorization.
--Risk analysis, including likelihood and impact assessment.
--Risk evaluation and prioritization.
--Risk treatment recommendations.
--Security control selection and evaluation.
--ISO/IEC 27001 framework and control mapping.
--Statement of Applicability (SoA) review and validation.
--Assessment documentation and final verification.
-
-AI tools served as supporting resources throughout the process. Final assessment decisions and validation remained the author's responsibility.
-
-Educational and Professional Development:
-
-The assessment demonstrates the application of knowledge acquired through the author's IT education, completed certifications, diplomas, and independent GRC learning.
-
-Disclaimer: This is an independent educational project and portfolio demonstration. It does not represent a formal audit, independent assurance engagement, or professional compliance assessment of an actual organization.
+## Acknowledgements
+- **Scenario:** based on a GRC training scenario (PayLoop, a fictional fintech).
+- **AI assistance:** built with help from Claude (Anthropic) for structure, drafting, scripts and the Statement of Applicability. The author reviewed and validated the SoA control links (see `docs/statement_of_applicability.md`).
 
 ## License
 MIT

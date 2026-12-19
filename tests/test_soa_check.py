@@ -42,7 +42,7 @@ class TestSoA(unittest.TestCase):
     def test_provenance_counts(self):
         links = sum(len([x for x in r["linked_risks"].split(";") if x]) for r in self.soa)
         added = sum(len([x for x in r["analyst_added_links"].split(";") if x]) for r in self.soa)
-        self.assertEqual((links, links - added, added), (80, 25, 55))
+        self.assertEqual((links, links - added, added), (69, 25, 44))
 
     def test_source_links_not_flagged(self):
         by_id = {r["control_id"]: r for r in self.soa}
@@ -55,6 +55,29 @@ class TestSoA(unittest.TestCase):
             if r["control_id"] == "8.9":
                 r["analyst_added_links"] = ""
         self.assertTrue(any("analyst_added_links" in p for p in sc.validate(bad, self.ids, self.map)))
+
+    def test_removed_links_are_gone(self):
+        by_id = {r["control_id"]: r for r in self.soa}
+        for cid, rid in [("5.3", "R-002"), ("6.7", "R-007"), ("8.33", "R-010"), ("8.14", "R-004")]:
+            self.assertNotIn(rid, by_id[cid]["linked_risks"].split(";"))
+
+    def test_kept_by_author_decision(self):
+        by_id = {r["control_id"]: r for r in self.soa}
+        for cid in ("7.10", "7.14"):
+            self.assertIn("R-007", by_id[cid]["linked_risks"].split(";"))
+            self.assertTrue(by_id[cid]["validation"])
+
+    def test_unlinked_controls_stay_applicable(self):
+        by_id = {r["control_id"]: r for r in self.soa}
+        for cid in ("5.13", "6.7", "8.23"):
+            self.assertEqual((by_id[cid]["applicable"], by_id[cid]["linked_risks"]), ("Yes", ""))
+
+    def test_detects_missing_validation(self):
+        bad = [dict(r) for r in self.soa]
+        for r in bad:
+            if r["control_id"] == "8.9":
+                r["validation"] = ""
+        self.assertTrue(any("no validation record" in p for p in sc.validate(bad, self.ids, self.map)))
 
     def test_detects_missing_control(self):
         problems = sc.validate(self.soa[1:], self.ids, self.map)

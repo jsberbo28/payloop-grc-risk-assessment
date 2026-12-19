@@ -9,6 +9,7 @@ Checks performed
   - every control cited in compliance_mapping.csv is applicable and linked to that risk
   - every Planned or Partial control has a linked risk and a target date
   - analyst_added_links lists exactly the links NOT supported by compliance_mapping.csv (provenance)
+  - every analyst-added link has been validated by the author (validation column filled)
 """
 import argparse
 import csv
@@ -73,6 +74,8 @@ def validate(soa, register_ids, mapping):
         links = [x for x in r["linked_risks"].split(";") if x]
         expected = {x for x in links if r["control_id"] not in src.get(x, set())}
         recorded = {x for x in r.get("analyst_added_links", "").split(";") if x}
+        if recorded and not r.get("validation", "").strip():
+            problems.append(f"{r['control_id']}: analyst-added link has no validation record")
         if expected != recorded:
             problems.append(f"{r['control_id']}: analyst_added_links should be "
                             f"{sorted(expected) or 'empty'} but is {sorted(recorded) or 'empty'}")
@@ -99,7 +102,7 @@ def report(soa, register, problems, mapping):
     app = [r for r in soa if r["applicable"] == "Yes"]
     st = Counter(r["implementation_status"] for r in soa)
     o = ["# Statement of Applicability (SoA): PayLoop Fintech", "",
-         "**ISO/IEC 27001:2022, clause 6.1.3 d)** | Version 0.2 | **DRAFT, pending approval by the CISO and management**", "",
+         "**ISO/IEC 27001:2022, clause 6.1.3 d)** | Version 0.3 | **DRAFT, pending approval by the CISO and management**", "",
          "> PayLoop is a fictional practice scenario. Statuses come from facts in the scenario; where the scenario",
          "> is silent, the status is **Not assessed** rather than guessed. Control titles are shortened, so check",
          "> wording against your licensed copy of the standard.", "",
@@ -119,7 +122,7 @@ def report(soa, register, problems, mapping):
     o += ["", "## Risk traceability", "",
           "How many applicable controls treat each risk (from `data/risk_register.csv`). "
           "A control ID marked with * is an **analyst addition**: it is not in `data/compliance_mapping.csv` "
-          "and needs to be validated. Unmarked IDs come from the source compliance mapping.", "",
+          "and the author has reviewed and validated it. Unmarked IDs come from the source compliance mapping.", "",
           "| Risk | Inherent | Controls linked | From source mapping | Analyst additions | Control IDs |",
           "|---|---|---|---|---|---|"]
     link, added = defaultdict(list), defaultdict(set)
@@ -136,7 +139,7 @@ def report(soa, register, problems, mapping):
     total = sum(len(v) for v in link.values())
     extra = sum(len(v) for v in added.values())
     o += ["", f"Of **{total}** control-to-risk links, **{total - extra}** come from the source compliance mapping "
-              f"(which covers R-001 to R-007) and **{extra}** are analyst additions to validate."]
+              f"(which covers R-001 to R-007) and **{extra}** are analyst additions validated by the author."]
     for t in THEMES:
         o += ["", f"## {t} controls", "",
               "| ID | Control | Applicable | Status | Linked risks | Target | Justification / planned action |",
