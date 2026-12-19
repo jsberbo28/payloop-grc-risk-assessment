@@ -75,5 +75,29 @@ inherent vs residual scoring | treatment options (mitigate, avoid, transfer, acc
 ISO 27001 Annex A and NIST CSF mapping | Statement of Applicability | vendor tiering | incident severity and notification |
 KRIs and board communication
 
+## Acknowledgements & Project Transparency
+Company and Scenario Development :
+PayLoop is a fictional fintech company created with AI assistance. Its organizational background, business operations, company setup, and initial risk scenarios were developed for educational and GRC portfolio demonstration purposes.
+
+GRC Assessment and Validation:
+The GRC assessment and validation were conducted by the author, drawing upon acquired knowledge, educational background, and completed professional certifications and diplomas.
+The author's responsibilities included:
+-Risk identification and categorization.
+-Risk analysis, including likelihood and impact assessment.
+-Risk evaluation and prioritization.
+-Risk treatment recommendations.
+-Security control selection and evaluation.
+-ISO/IEC 27001 framework and control mapping.
+-Statement of Applicability (SoA) review and validation.
+-Assessment documentation and final verification.
+
+AI tools served as supporting resources throughout the process. Final assessment decisions and validation remained the author's responsibility.
+
+Educational and Professional Development:
+
+The assessment demonstrates the application of knowledge acquired through the author's IT education, completed certifications, diplomas, and independent GRC learning.
+
+Disclaimer: This is an independent educational project and portfolio demonstration. It does not represent a formal audit, independent assurance engagement, or professional compliance assessment of an actual organization.
+
 ## License
 MIT
