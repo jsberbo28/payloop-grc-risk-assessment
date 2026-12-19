@@ -24,10 +24,11 @@ scoring, treatment, compliance mapping, third-party risk, incident response, and
 | Monitoring and KRIs | `docs/09-monitoring-and-kris.md` |
 | Key lessons | `docs/10-key-lessons.md` |
 | Generated summary and heat maps | `docs/generated_report.md` |
+| **Statement of Applicability (all 93 Annex A controls)** | `docs/statement_of_applicability.md` |
 
 ## Data files (`data/`)
 `risk_register.csv` (13 risks) | `assets.csv` | `raci.csv` | `compliance_mapping.csv` |
-`vendor_tiers.csv` | `incident_severity_matrix.csv` | `kris.csv` | `roadmap_90_day.csv`
+`vendor_tiers.csv` | `incident_severity_matrix.csv` | `kris.csv` | `roadmap_90_day.csv` | `soa.csv`
 
 ## Key results
 - **13 risks** identified: **1 Critical** (R-001, no MFA on the AWS admin console) and **12 High**
@@ -49,10 +50,29 @@ python -m unittest discover tests
 ```
 Requires Python 3.9+. No external packages.
 
+## Statement of Applicability (SoA)
+`data/soa.csv` lists all **93 ISO/IEC 27001:2022 Annex A controls**, each with an applicability decision,
+justification, linked risks, implementation status and target date. The readable version is
+`docs/statement_of_applicability.md` (draft v0.2, pending approval).
+
+- **91 applicable, 2 not applicable** (7.12 and 8.30, both with written reasons marked as assumptions to validate)
+- Status counts: 6 Partial, 34 Planned, 51 Not assessed, 0 Implemented. Controls the scenario does not describe are
+  marked *Not assessed* rather than guessed.
+- Every one of the 13 risks traces to at least one control.
+- **Provenance:** of 80 control-to-risk links, 25 come from the source compliance mapping (R-001 to R-007) and 55 are
+  analyst additions, marked with `*` in the report and listed in the `analyst_added_links` column for validation.
+  R-008 to R-013 have no source mapping, so all of their links are additions.
+
+```bash
+python src/soa_check.py
+```
+It checks all 93 controls are present once, exclusions are justified, linked risk IDs exist in the register, every
+Planned or Partial control has a target date, and the provenance flags match the source compliance mapping.
+
 ## Skills demonstrated
 Risk appetite and RACI design | asset valuation (CIA) | risk statements (cause, event, impact) |
 inherent vs residual scoring | treatment options (mitigate, avoid, transfer, accept) |
-ISO 27001 Annex A and NIST CSF mapping | vendor tiering | incident severity and notification |
+ISO 27001 Annex A and NIST CSF mapping | Statement of Applicability | vendor tiering | incident severity and notification |
 KRIs and board communication
 
 ## License

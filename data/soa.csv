@@ -1,0 +1,94 @@
+control_id,theme,control_name,applicable,justification,linked_risks,analyst_added_links,implementation_status,planned_action,target
+5.1,Organizational,Policies for information security,Yes,"Analyst addition, to validate: R-011",R-011,R-011,Partial,"Outdated policies sit in a shared folder; rewrite, approve and set a review cycle",6 weeks
+5.2,Organizational,Information security roles and responsibilities,Yes,"Analyst addition, to validate: R-011",R-011,R-011,Planned,RACI designed in Phase 1; needs formal approval,6 weeks
+5.3,Organizational,Segregation of duties,Yes,"Analyst addition, to validate: R-002, R-009",R-002;R-009,R-002;R-009,Planned,Separate approver for production changes; no shared admin accounts,30 days
+5.4,Organizational,Management responsibilities,Yes,"Analyst addition, to validate: R-011",R-011,R-011,Planned,Board approves risk appetite; management approves risk policy,6 weeks
+5.5,Organizational,Contact with authorities,Yes,"Analyst addition, to validate: R-012",R-012,R-012,Planned,Regulator and law-enforcement contacts held in the breach-notification procedure,6 weeks
+5.6,Organizational,Contact with special interest groups,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+5.7,Organizational,Threat intelligence,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+5.8,Organizational,Information security in project management,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+5.9,Organizational,Inventory of information and other associated assets,Yes,"Analyst addition, to validate: R-007, R-010",R-007;R-010,R-007;R-010,Planned,Asset inventory (MDM) and data inventory for ID scans,30 days
+5.10,Organizational,Acceptable use of information and other associated assets,Yes,"Analyst addition, to validate: R-005",R-005,R-005,Not assessed,Assess current state and collect evidence,
+5.11,Organizational,Return of assets,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+5.12,Organizational,Classification of information,Yes,"Analyst addition, to validate: R-010",R-010,R-010,Planned,Classify customer personal data and national ID scans,90 days
+5.13,Organizational,Labelling of information,Yes,"Analyst addition, to validate: R-010",R-010,R-010,Not assessed,Assess current state and collect evidence,
+5.14,Organizational,Information transfer,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Not assessed,Assess current state and collect evidence,
+5.15,Organizational,Access control,Yes,Source compliance mapping: R-001,R-001,,Partial,Password policy only; enforce MFA and least-privilege IAM,30 days
+5.16,Organizational,Identity management,Yes,Source compliance mapping: R-002,R-002,,Planned,Named individual accounts replace the shared admin login,30 days
+5.17,Organizational,Authentication information,Yes,Source compliance mapping: R-001,R-001,,Partial,MFA on email only; extend to the AWS console,30 days
+5.18,Organizational,Access rights,Yes,"Source compliance mapping: R-002; Analyst addition, to validate: R-008",R-002;R-008,R-008,Planned,Role-based access and quarterly access reviews,30 days
+5.19,Organizational,Information security in supplier relationships,Yes,"Source compliance mapping: R-003; Analyst addition, to validate: R-008",R-003;R-008,R-008,Planned,Vendor register with tiers; call center classed High,60 days
+5.20,Organizational,Addressing information security within supplier agreements,Yes,"Source compliance mapping: R-003; Analyst addition, to validate: R-008",R-003;R-008,R-008,Planned,"Audit rights, breach notice, indemnity and data processing agreement",60 days
+5.21,Organizational,Managing information security in the ICT supply chain,Yes,"Analyst addition, to validate: R-003",R-003,R-003,Not assessed,Assess current state and collect evidence,
+5.22,Organizational,"Monitoring, review and change management of supplier services",Yes,Source compliance mapping: R-003,R-003,,Planned,Obtain SOC 2 or PCI AOC; annual review of critical vendors,60 days
+5.23,Organizational,Information security for use of cloud services,Yes,"Analyst addition, to validate: R-001, R-004",R-001;R-004,R-001;R-004,Not assessed,Assess current state and collect evidence,
+5.24,Organizational,Information security incident management planning and preparation,Yes,Source compliance mapping: R-006,R-006,,Planned,"Incident policy, severity matrix, log and templates",6 weeks
+5.25,Organizational,Assessment and decision on information security events,Yes,Source compliance mapping: R-006,R-006,,Planned,Triage and classification rules,6 weeks
+5.26,Organizational,Response to information security incidents,Yes,"Source compliance mapping: R-006; Analyst addition, to validate: R-012",R-006;R-012,R-012,Planned,"Containment, notification and escalation steps",6 weeks
+5.27,Organizational,Learning from information security incidents,Yes,Source compliance mapping: R-006,R-006,,Planned,Lessons-learned review and corrective actions,6 weeks
+5.28,Organizational,Collection of evidence,Yes,"Analyst addition, to validate: R-006",R-006,R-006,Planned,Back-dated records for the phishing event and lost laptop; preserve logs,6 weeks
+5.29,Organizational,Information security during disruption,Yes,Source compliance mapping: R-004,R-004,,Planned,Define RTO and RPO,60 days
+5.30,Organizational,ICT readiness for business continuity,Yes,Source compliance mapping: R-004,R-004,,Planned,Quarterly restore tests and continuity plan,60 days
+5.31,Organizational,"Legal, statutory, regulatory and contractual requirements",Yes,"Analyst addition, to validate: R-012, R-013",R-012;R-013,R-012;R-013,Planned,DPO confirms notification deadlines per country; track bank contract duties,6 weeks
+5.32,Organizational,Intellectual property rights,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+5.33,Organizational,Protection of records,Yes,"Analyst addition, to validate: R-010",R-010,R-010,Planned,Retention schedule,90 days
+5.34,Organizational,Privacy and protection of PII,Yes,"Analyst addition, to validate: R-008, R-010, R-012",R-008;R-010;R-012,R-008;R-010;R-012,Planned,Privacy impact assessment and PII handling rules,6 weeks
+5.35,Organizational,Independent review of information security,Yes,"Analyst addition, to validate: R-011, R-013",R-011;R-013,R-011;R-013,Planned,Internal audit under clause 9.2 and bank gap assessment,6 weeks
+5.36,Organizational,"Compliance with policies, rules and standards for information security",Yes,"Analyst addition, to validate: R-011",R-011,R-011,Planned,Management review and policy compliance checks,6 weeks
+5.37,Organizational,Documented operating procedures,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+6.1,People,Screening,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Not assessed,Assess current state and collect evidence,
+6.2,People,Terms and conditions of employment,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+6.3,People,"Information security awareness, education and training",Yes,Source compliance mapping: R-005,R-005,,Partial,Training is 14 months old; move to role-based training with phishing simulations,6 weeks
+6.4,People,Disciplinary process,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+6.5,People,Responsibilities after termination or change of employment,Yes,"Analyst addition, to validate: R-002",R-002,R-002,Not assessed,Assess current state and collect evidence,
+6.6,People,Confidentiality or non-disclosure agreements,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Not assessed,Assess current state and collect evidence,
+6.7,People,Remote working,Yes,"Analyst addition, to validate: R-007",R-007,R-007,Not assessed,Assess current state and collect evidence,
+6.8,People,Information security event reporting,Yes,"Source compliance mapping: R-005, R-006",R-005;R-006,,Planned,One-click report button and hotline,6 weeks
+7.1,Physical,Physical security perimeters,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.2,Physical,Physical entry,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.3,Physical,"Securing offices, rooms and facilities",Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.4,Physical,Physical security monitoring,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.5,Physical,Protecting against physical and environmental threats,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.6,Physical,Working in secure areas,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.7,Physical,Clear desk and clear screen,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Not assessed,Assess current state and collect evidence,
+7.8,Physical,Equipment siting and protection,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.9,Physical,Security of assets off-premises,Yes,Source compliance mapping: R-007,R-007,,Planned,Lost-device procedure and remote wipe,30 days
+7.10,Physical,Storage media,Yes,"Analyst addition, to validate: R-007",R-007,R-007,Not assessed,Assess current state and collect evidence,
+7.11,Physical,Supporting utilities,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.12,Physical,Cabling security,No,Assumption to validate: no on-premises server room or data centre; production runs in AWS and office cabling is managed by the building landlord. Review if scope changes.,,,Not applicable,,
+7.13,Physical,Equipment maintenance,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+7.14,Physical,Secure disposal or re-use of equipment,Yes,"Analyst addition, to validate: R-007",R-007,R-007,Not assessed,Assess current state and collect evidence,
+8.1,Technological,User endpoint devices,Yes,Source compliance mapping: R-007,R-007,,Planned,Full-disk encryption and MDM on all laptops,30 days
+8.2,Technological,Privileged access rights,Yes,"Source compliance mapping: R-001, R-002",R-001;R-002,,Planned,"Break-glass account, least privilege, vault or PAM",30 days
+8.3,Technological,Information access restriction,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Planned,Remove ID-scan visibility from support views,60 days
+8.4,Technological,Access to source code,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Planned,Protected branches,60 days
+8.5,Technological,Secure authentication,Yes,Source compliance mapping: R-001,R-001,,Partial,MFA on email only; enforce on the AWS console,30 days
+8.6,Technological,Capacity management,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.7,Technological,Protection against malware,Yes,Source compliance mapping: R-005,R-005,,Not assessed,Assess current state and collect evidence,
+8.8,Technological,Management of technical vulnerabilities,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.9,Technological,Configuration management,Yes,"Analyst addition, to validate: R-001",R-001,R-001,Not assessed,Assess current state and collect evidence,
+8.10,Technological,Information deletion,Yes,"Analyst addition, to validate: R-010",R-010,R-010,Planned,Apply the retention schedule to ID scans,90 days
+8.11,Technological,Data masking,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Planned,Mask PII in call center views,60 days
+8.12,Technological,Data leakage prevention,Yes,"Analyst addition, to validate: R-008",R-008,R-008,Not assessed,Assess current state and collect evidence,
+8.13,Technological,Information backup,Yes,Source compliance mapping: R-004,R-004,,Partial,Nightly backups exist but were never restore-tested; add offsite or immutable copies,60 days
+8.14,Technological,Redundancy of information processing facilities,Yes,"Analyst addition, to validate: R-004",R-004,R-004,Not assessed,Assess current state and collect evidence,
+8.15,Technological,Logging,Yes,"Source compliance mapping: R-002; Analyst addition, to validate: R-008",R-002;R-008,R-008,Planned,Enable CloudTrail; log call center sessions,30 days
+8.16,Technological,Monitoring activities,Yes,"Analyst addition, to validate: R-006",R-006,R-006,Not assessed,Assess current state and collect evidence,
+8.17,Technological,Clock synchronization,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.18,Technological,Use of privileged utility programs,Yes,"Analyst addition, to validate: R-002",R-002,R-002,Not assessed,Assess current state and collect evidence,
+8.19,Technological,Installation of software on operational systems,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Not assessed,Assess current state and collect evidence,
+8.20,Technological,Networks security,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.21,Technological,Security of network services,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.22,Technological,Segregation of networks,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.23,Technological,Web filtering,Yes,"Analyst addition, to validate: R-005",R-005,R-005,Not assessed,Assess current state and collect evidence,
+8.24,Technological,Use of cryptography,Yes,"Source compliance mapping: R-007; Analyst addition, to validate: R-010",R-007;R-010,R-010,Planned,Disk encryption and encryption at rest for ID scans,30 days
+8.25,Technological,Secure development life cycle,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Not assessed,Assess current state and collect evidence,
+8.26,Technological,Application security requirements,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.27,Technological,Secure system architecture and engineering principles,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
+8.28,Technological,Secure coding,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Not assessed,Assess current state and collect evidence,
+8.29,Technological,Security testing in development and acceptance,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Not assessed,Assess current state and collect evidence,
+8.30,Technological,Outsourced development,No,"Assumption to validate: software is developed in-house by PayLoop's six engineers, with no outsourced development. Review if a development supplier is added.",,,Not applicable,,
+8.31,Technological,"Separation of development, test and production environments",Yes,"Analyst addition, to validate: R-009",R-009,R-009,Not assessed,Assess current state and collect evidence,
+8.32,Technological,Change management,Yes,"Analyst addition, to validate: R-009",R-009,R-009,Planned,Mandatory peer review and a separate approver,60 days
+8.33,Technological,Test information,Yes,"Analyst addition, to validate: R-010",R-010,R-010,Not assessed,Assess current state and collect evidence,
+8.34,Technological,Protection of information systems during audit testing,Yes,"Baseline control for a payment fintech; no risk linked yet, so assess current state",,,Not assessed,Assess current state and collect evidence,
