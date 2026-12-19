@@ -1,0 +1,8 @@
+kri,target,frequency,owner
+Percent of privileged accounts with MFA,100%,Monthly,CTO
+Laptops with full-disk encryption,100%,Monthly,Head of IT
+Backup restore tests passed,100% each quarter,Quarterly,CTO
+Phishing simulation click rate,Below 5%,Quarterly,CISO
+Critical vendors reviewed in last 12 months,100%,Quarterly,CISO / Procurement
+Incidents reported within the target time,95% or higher,Monthly,CISO
+Open High or Critical risks past their due date,0,Monthly,GRC analyst

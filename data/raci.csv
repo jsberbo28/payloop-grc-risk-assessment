@@ -1,0 +1,9 @@
+Activity,Board,CEO,CISO,CTO,DPO,Risk owner,GRC analyst
+"Draft risk policy, method and appetite",I,I,A,C,C,I,R
+Approve risk appetite,A,R,C,C,C,I,I
+Maintain the risk register,I,I,A,C,C,C,R
+Treat individual risks (carry out actions),-,I,C,C,C,A / R,C
+Accept a High or Critical risk,A (Critical),A (High),C,C,C,R,I
+Vendor risk assessment,-,I,A,C,C,R (Procurement),R
+Breach-notification decision,I,A,C,C,R,I,C
+Report risk posture to the Board,I,C,A,C,C,I,R

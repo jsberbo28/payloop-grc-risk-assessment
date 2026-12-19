@@ -1,0 +1,5 @@
+tier,criteria,examples,minimum_oversight
+Critical,"Handles card or sensitive data at scale, or an outage stops core services.",Payment processor / tokenization; AWS,Full assessment before onboarding and yearly; SOC 2 Type II or PCI AOC; right to audit; breach notice within 24 to 72 hours; exit plan.
+High,"Has access to personal data or production systems, but is not a single point of failure.",Outsourced call center,Yearly questionnaire plus evidence; access reviews; data processing agreement; on-site or remote audit.
+Medium,Limited data access; moderate business impact.,Marketing or HR tools,Questionnaire at onboarding; review every 2 years.
+Low,No data access and easily replaced.,Office suppliers,Standard contract terms only.

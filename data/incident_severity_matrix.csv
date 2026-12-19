@@ -1,0 +1,5 @@
+severity,examples,response_target,informed
+Critical,Confirmed customer data exposure; admin account compromised; payment outage,Immediate; incident lead within 1 hour,"CEO, CTO, DPO, Legal, Board, bank partner as per contract"
+High,Lost unencrypted device with sensitive data; successful phish with credential theft,Within 4 hours,"CISO, CTO, DPO, CEO"
+Medium,"Phish clicked, no credentials entered; policy violation",Within 1 business day,"CISO, line manager"
+Low,"Blocked malware, reported suspicious email",Within 3 business days,Security team (logged)

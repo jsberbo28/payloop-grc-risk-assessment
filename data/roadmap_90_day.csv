@@ -1,0 +1,4 @@
+period,actions
+Days 1 to 30,"Enforce MFA on the cloud console and remove shared admin accounts (R-001, R-002). Encrypt all laptops and enable remote wipe (R-007). Open incident records for the phishing event and the lost laptop (R-006). Approve the risk policy and appetite (R-011)."
+Days 31 to 60,"Review the payment processor's security attestation and update contract terms (R-003). Run the first backup restore test (R-004). Launch the incident process and a tabletop exercise (R-006). Start phishing training and limit what call-center staff can see (R-005, R-008)."
+Days 61 to 90,Approve and test the breach-notification procedure (R-012). Add change-approval gates (R-009). Complete data classification and encryption review (R-010). Deliver the evidence pack to the bank (R-013) and hold the first quarterly risk review with the Board.

@@ -1,0 +1,8 @@
+risk,iso27001_2022_annex_a,nist_csf_2_0,audit_evidence
+R-001,5.15 Access control; 5.17 Authentication information; 8.2 Privileged access rights; 8.5 Secure authentication,Protect (PR.AA),AWS IAM export showing MFA enforced for every user; MFA policy; list of privileged users.
+R-002,5.16 Identity management; 5.18 Access rights; 8.2 Privileged access rights; 8.15 Logging,"Protect, Detect",Named-account list; CloudTrail logs enabled; signed quarterly access review; vault or PAM records.
+R-005,"6.3 Awareness, education and training; 6.8 Event reporting; 8.7 Protection against malware",Protect (PR.AT),Training content and attendance; phishing simulation results; reporting channel in use.
+R-006,5.24 Incident planning; 5.25 Event assessment; 5.26 Incident response; 5.27 Learning from incidents; 6.8 Event reporting,"Respond (RS.MA), Detect",Incident policy; incident log including back-filled entries; tabletop exercise report.
+R-007,8.1 User endpoint devices; 7.9 Off-premises assets; 8.24 Use of cryptography,Protect (PR.DS),MDM report showing percent of encrypted devices; lost-device procedure; asset inventory.
+R-003 (also bank-critical),5.19 Supplier relationships; 5.20 Supplier agreements; 5.22 Monitoring and review of supplier services,Govern (GV.SC),Vendor register with tiers; SOC 2 or PCI AOC on file; review minutes; contract clauses.
+R-004 (also bank-critical),8.13 Information backup; 5.29 Security during disruption; 5.30 ICT readiness for continuity,"Recover (RC), Protect",Restore test reports; documented RTO and RPO; continuity plan.
