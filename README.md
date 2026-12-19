@@ -77,9 +77,10 @@ KRIs and board communication
 
 ## Acknowledgements
 
-1. AI contribution: Creation of the fictional company, business environment, and supporting scenarios.
-2. My contribution: Risk assessment, risk register, risk treatment, control mapping, and SoA development.
-3. Academic foundation: Diploma in ISO 27001:2022 - Information Security Management System, Diploma in Cyber Security,Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamental, and YouTube learning. 
-
+1. Scenario:The PayLoop fictional company, business environment and model-answer document were created with AI.
+2. AI assistance in this repo:Claude (Anthropic) organised the model answer into documents and data files, wrote the validation scripts and tests, and drafted the Statement of Applicability.
+3. My contribution: Reviewed and validated the SoA control links (removed 11, kept 44 after my own judgment), checked the mapping against the source document, and published the project.
+4. Academic foundation: Diploma in ISO 27001:2022 Information Security Management System, Diploma in Cyber Security, Microsoft Cybersecurity Course (Security, Compliance, and Identity Fundamentals), and YouTube learning.
+   
 ## License
 MIT
