@@ -27,4 +27,4 @@
 
 - Which subprocessors do you use, how do you assess them, and what happens to our data when the contract ends?
 
-**Result for PayLoop:** the processor is **Critical** and its two-year-old, unreviewed report must be refreshed first. The call center is **High** because of the human-access and cross-border risk, so it needs masked views and strong contract terms.
+ Answer: The processor is **Critical** and its two-year-old, unreviewed report must be refreshed first. The call center is **High** because of the human-access and cross-border risk, so it needs masked views and strong contract terms.
