@@ -76,8 +76,10 @@ ISO 27001 Annex A and NIST CSF mapping | Statement of Applicability | vendor tie
 KRIs and board communication
 
 ## Acknowledgements
-- **Scenario:** based on a GRC training scenario (PayLoop, a fictional fintech).
-- **AI assistance:** built with help from Claude (Anthropic) for structure, drafting, scripts and the Statement of Applicability. The author reviewed and validated the SoA control links (see `docs/statement_of_applicability.md`).
+
+1. AI contribution: Creation of the fictional company, business environment, and supporting scenarios.
+2. My contribution: Risk assessment, risk register, risk treatment, control mapping, and SoA development.
+3. Academic foundation: Diploma in ISO 27001:2022 - Information Security Management System, Diploma in Cyber Security,Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamental, and YouTube learning. 
 
 ## License
 MIT
